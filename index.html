@@ -1,0 +1,38 @@
+<html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Faye 💚</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="openSound" src="open.mp3"></audio>
+
+<!-- ENVELOPE -->
+<div id="envelope" onclick="openEnvelope()">
+  <div class="flap"></div>
+  <div class="wax">J</div>
+</div>
+
+<!-- LETTER -->
+<div id="letter">
+  <h2>My Dearest Faye 💚</h2>
+  <p>I wrote this with all my heart.<br><br>Will you be my Valentine?</p>
+
+  <p class="signature">Love,<br>Jedi 💗</p>
+
+  <div class="choices">
+    <button onclick="sayYes()">YES</button>
+    <button onclick="sayNo()">NO</button>
+  </div>
+
+  <div id="extra"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
